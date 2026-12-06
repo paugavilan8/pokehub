@@ -1,6 +1,6 @@
 {
- "pricesDate": "2026-12-04T23:53:12.000Z",
- "generatedAt": "2026-12-05T13:43:18.510Z",
+ "pricesDate": "2026-12-05T20:14:39.000Z",
+ "generatedAt": "2026-12-06T13:54:25.477Z",
  "sets": [
   {
    "id": "me06",
@@ -18,8 +18,8 @@
      "idProduct": 903958,
      "name": "Delta Reign Booster",
      "price": {
-      "trend": 4.54,
-      "low": 3.7,
+      "trend": 4.65,
+      "low": 3.75,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -30,7 +30,7 @@
      "idProduct": 903956,
      "name": "Delta Reign Booster Box",
      "price": {
-      "trend": 162.67,
+      "trend": 163.09,
       "low": 80,
       "avg30": null,
       "avg7": null,
@@ -42,8 +42,8 @@
      "idProduct": 903955,
      "name": "Delta Reign Elite Trainer Box",
      "price": {
-      "trend": 65.12,
-      "low": 49.5,
+      "trend": 65.66,
+      "low": 49.89,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -54,8 +54,8 @@
      "idProduct": 903945,
      "name": "Delta Reign Booster Bundle",
      "price": {
-      "trend": 31.88,
-      "low": 26,
+      "trend": 32.28,
+      "low": 28.5,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -79,7 +79,7 @@
      "idProduct": 890360,
      "name": "30th Celebration Booster",
      "price": {
-      "trend": 9.21,
+      "trend": 9.48,
       "low": 6.9,
       "avg30": null,
       "avg7": null,
@@ -91,8 +91,8 @@
      "idProduct": 895551,
      "name": "30th Celebration Elite Trainer Box",
      "price": {
-      "trend": 106.03,
-      "low": 77,
+      "trend": 106.01,
+      "low": 78,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -103,7 +103,7 @@
      "idProduct": 895561,
      "name": "30th Celebration Booster Bundle",
      "price": {
-      "trend": 60.85,
+      "trend": 60.55,
       "low": 43.99,
       "avg30": null,
       "avg7": null,
@@ -130,7 +130,7 @@
      "idProduct": 895656,
      "name": "Storm Emeralda Booster",
      "price": {
-      "trend": 2.43,
+      "trend": 2.4,
       "low": 1.96,
       "avg30": null,
       "avg7": null,
@@ -142,7 +142,7 @@
      "idProduct": 895668,
      "name": "Storm Emeralda Booster Box",
      "price": {
-      "trend": 59.05,
+      "trend": 58.35,
       "low": 51,
       "avg30": null,
       "avg7": null,
@@ -167,7 +167,7 @@
      "idProduct": 885547,
      "name": "Pitch Black Booster",
      "price": {
-      "trend": 4.91,
+      "trend": 4.95,
       "low": 3.9,
       "avg30": null,
       "avg7": null,
@@ -179,7 +179,7 @@
      "idProduct": 885545,
      "name": "Pitch Black Booster Box",
      "price": {
-      "trend": 163.3,
+      "trend": 163.91,
       "low": 139.99,
       "avg30": null,
       "avg7": null,
@@ -191,7 +191,7 @@
      "idProduct": 885542,
      "name": "Pitch Black Elite Trainer Box",
      "price": {
-      "trend": 61.92,
+      "trend": 62.04,
       "low": 46,
       "avg30": null,
       "avg7": null,
@@ -203,7 +203,7 @@
      "idProduct": 885539,
      "name": "Pitch Black Booster Bundle",
      "price": {
-      "trend": 34.76,
+      "trend": 34.34,
       "low": 25,
       "avg30": null,
       "avg7": null,
@@ -228,7 +228,7 @@
      "idProduct": 877296,
      "name": "Chaos Rising Booster",
      "price": {
-      "trend": 4.9,
+      "trend": 4.91,
       "low": 3.7,
       "avg30": null,
       "avg7": null,
@@ -240,7 +240,7 @@
      "idProduct": 877295,
      "name": "Chaos Rising Booster Box",
      "price": {
-      "trend": 166.95,
+      "trend": 168.15,
       "low": 120,
       "avg30": null,
       "avg7": null,
@@ -252,8 +252,8 @@
      "idProduct": 877294,
      "name": "Chaos Rising Elite Trainer Box",
      "price": {
-      "trend": 59.05,
-      "low": 43.99,
+      "trend": 59.09,
+      "low": 42.99,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -291,7 +291,7 @@
      "idProduct": 883956,
      "name": "Abyss Eye Booster",
      "price": {
-      "trend": 1.95,
+      "trend": 1.96,
       "low": 0.02,
       "avg30": null,
       "avg7": null,
@@ -303,7 +303,7 @@
      "idProduct": 883955,
      "name": "Abyss Eye Booster Box",
      "price": {
-      "trend": 54.3,
+      "trend": 54.05,
       "low": 44.9,
       "avg30": null,
       "avg7": null,
@@ -328,7 +328,7 @@
      "idProduct": 865410,
      "name": "Perfect Order Booster",
      "price": {
-      "trend": 4.74,
+      "trend": 4.85,
       "low": 3.5,
       "avg30": null,
       "avg7": null,
@@ -340,7 +340,7 @@
      "idProduct": 865408,
      "name": "Perfect Order Booster Box",
      "price": {
-      "trend": 170.87,
+      "trend": 171.84,
       "low": 122.99,
       "avg30": null,
       "avg7": null,
@@ -352,8 +352,8 @@
      "idProduct": 865406,
      "name": "Perfect Order Elite Trainer Box",
      "price": {
-      "trend": 58.26,
-      "low": 38.99,
+      "trend": 57.68,
+      "low": 39.9,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -364,7 +364,7 @@
      "idProduct": 865404,
      "name": "Perfect Order Booster Bundle",
      "price": {
-      "trend": 36.29,
+      "trend": 35.96,
       "low": 28,
       "avg30": null,
       "avg7": null,
@@ -391,7 +391,7 @@
      "idProduct": 873179,
      "name": "Ninja Spinner Booster",
      "price": {
-      "trend": 1.77,
+      "trend": 1.79,
       "low": 1.1,
       "avg30": null,
       "avg7": null,
@@ -403,7 +403,7 @@
      "idProduct": 873182,
      "name": "Ninja Spinner Booster Box",
      "price": {
-      "trend": 46.96,
+      "trend": 48.01,
       "low": 41.49,
       "avg30": null,
       "avg7": null,
@@ -428,7 +428,7 @@
      "idProduct": 860562,
      "name": "Ascended Heroes Booster",
      "price": {
-      "trend": 9.8,
+      "trend": 10.2,
       "low": 6.9,
       "avg30": null,
       "avg7": null,
@@ -440,8 +440,8 @@
      "idProduct": 860574,
      "name": "Ascended Heroes Elite Trainer Box",
      "price": {
-      "trend": 110.44,
-      "low": 68,
+      "trend": 111.7,
+      "low": 72,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -452,8 +452,8 @@
      "idProduct": 860578,
      "name": "Ascended Heroes Booster Bundle",
      "price": {
-      "trend": 69.76,
-      "low": 39.99,
+      "trend": 70.15,
+      "low": 38.8,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -479,8 +479,8 @@
      "idProduct": 864284,
      "name": "Nihil Zero Booster",
      "price": {
-      "trend": 2.05,
-      "low": 1.2,
+      "trend": 2.01,
+      "low": 1.1,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -491,7 +491,7 @@
      "idProduct": 864283,
      "name": "Nihil Zero Booster Box",
      "price": {
-      "trend": 52.75,
+      "trend": 52.84,
       "low": 36.95,
       "avg30": null,
       "avg7": null,
@@ -530,7 +530,7 @@
      "idProduct": 858380,
      "name": "MEGA Dream ex Booster Box",
      "price": {
-      "trend": 73.25,
+      "trend": 73.55,
       "low": 59.9,
       "avg30": null,
       "avg7": null,
@@ -555,7 +555,7 @@
      "idProduct": 846729,
      "name": "Phantasmal Flames Booster",
      "price": {
-      "trend": 6.51,
+      "trend": 6.43,
       "low": 2.9,
       "avg30": null,
       "avg7": null,
@@ -567,7 +567,7 @@
      "idProduct": 846746,
      "name": "Phantasmal Flames Booster Box",
      "price": {
-      "trend": 260.72,
+      "trend": 257.79,
       "low": 145,
       "avg30": null,
       "avg7": null,
@@ -579,8 +579,8 @@
      "idProduct": 846744,
      "name": "Phantasmal Flames Elite Trainer Box",
      "price": {
-      "trend": 83.94,
-      "low": 59.55,
+      "trend": 82.96,
+      "low": 59.5,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -591,7 +591,7 @@
      "idProduct": 846734,
      "name": "Phantasmal Flames Booster Bundle",
      "price": {
-      "trend": 55.69,
+      "trend": 55.39,
       "low": 35,
       "avg30": null,
       "avg7": null,
@@ -616,7 +616,7 @@
      "idProduct": 834829,
      "name": "Mega Evolution Booster",
      "price": {
-      "trend": 5.14,
+      "trend": 4.94,
       "low": 4,
       "avg30": null,
       "avg7": null,
@@ -640,7 +640,7 @@
      "idProduct": 834830,
      "name": "Mega Evolution: Mega Lucario Elite Trainer Box",
      "price": {
-      "trend": 96.57,
+      "trend": 97.52,
       "low": 60,
       "avg30": null,
       "avg7": null,
@@ -691,7 +691,7 @@
      "idProduct": 845911,
      "name": "Inferno X Booster",
      "price": {
-      "trend": 1.97,
+      "trend": 1.96,
       "low": 1.69,
       "avg30": null,
       "avg7": null,
@@ -703,7 +703,7 @@
      "idProduct": 845910,
      "name": "Inferno X Booster Box",
      "price": {
-      "trend": 63.75,
+      "trend": 60.43,
       "low": 43.99,
       "avg30": null,
       "avg7": null,
@@ -730,7 +730,7 @@
      "idProduct": 831333,
      "name": "Mega Symphonia Booster",
      "price": {
-      "trend": 1.7,
+      "trend": 1.78,
       "low": 1.25,
       "avg30": null,
       "avg7": null,
@@ -742,7 +742,7 @@
      "idProduct": 831328,
      "name": "Mega Symphonia Booster Box",
      "price": {
-      "trend": 54.5,
+      "trend": 54.24,
       "low": 43.99,
       "avg30": null,
       "avg7": null,
@@ -781,7 +781,7 @@
      "idProduct": 831326,
      "name": "Mega Brave Booster Box",
      "price": {
-      "trend": 55.61,
+      "trend": 55.1,
       "low": 44.99,
       "avg30": null,
       "avg7": null,
@@ -832,7 +832,7 @@
      "idProduct": 824089,
      "name": "White Flare Elite Trainer Box",
      "price": {
-      "trend": 108.18,
+      "trend": 110.29,
       "low": 58.99,
       "avg30": null,
       "avg7": null,
@@ -844,7 +844,7 @@
      "idProduct": 824108,
      "name": "White Flare Booster Bundle",
      "price": {
-      "trend": 74.56,
+      "trend": 73.34,
       "low": 36,
       "avg30": null,
       "avg7": null,
@@ -869,7 +869,7 @@
      "idProduct": 824086,
      "name": "Black Bolt Booster",
      "price": {
-      "trend": 13.28,
+      "trend": 12.99,
       "low": 6.9,
       "avg30": null,
       "avg7": null,
@@ -881,8 +881,8 @@
      "idProduct": 824088,
      "name": "Black Bolt Elite Trainer Box",
      "price": {
-      "trend": 118.18,
-      "low": 57,
+      "trend": 119.69,
+      "low": 62,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -893,7 +893,7 @@
      "idProduct": 824107,
      "name": "Black Bolt Booster Bundle",
      "price": {
-      "trend": 75.18,
+      "trend": 74.46,
       "low": 41.9,
       "avg30": null,
       "avg7": null,
@@ -920,7 +920,7 @@
      "idProduct": 823796,
      "name": "Black Bolt JP Booster",
      "price": {
-      "trend": 3.29,
+      "trend": 3.52,
       "low": 2.49,
       "avg30": null,
       "avg7": null,
@@ -932,7 +932,7 @@
      "idProduct": 823792,
      "name": "Black Bolt JP Booster Box",
      "price": {
-      "trend": 68.84,
+      "trend": 69.81,
       "low": 51.3,
       "avg30": null,
       "avg7": null,
@@ -959,7 +959,7 @@
      "idProduct": 823797,
      "name": "White Flare JP Booster",
      "price": {
-      "trend": 3.15,
+      "trend": 3.44,
       "low": 2.49,
       "avg30": null,
       "avg7": null,
@@ -971,8 +971,8 @@
      "idProduct": 823793,
      "name": "White Flare JP Booster Box",
      "price": {
-      "trend": 71.66,
-      "low": 50.99,
+      "trend": 69.79,
+      "low": 52.89,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -996,7 +996,7 @@
      "idProduct": 818570,
      "name": "Destined Rivals Booster",
      "price": {
-      "trend": 6.81,
+      "trend": 6.93,
       "low": 4.8,
       "avg30": null,
       "avg7": null,
@@ -1008,8 +1008,8 @@
      "idProduct": 818574,
      "name": "Destined Rivals Booster Box",
      "price": {
-      "trend": 272.78,
-      "low": 179.99,
+      "trend": 278.23,
+      "low": 175,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -1020,8 +1020,8 @@
      "idProduct": 818585,
      "name": "Destined Rivals Elite Trainer Box",
      "price": {
-      "trend": 108.44,
-      "low": 97.49,
+      "trend": 109.08,
+      "low": 96,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -1032,7 +1032,7 @@
      "idProduct": 818578,
      "name": "Destined Rivals Booster Bundle",
      "price": {
-      "trend": 62.43,
+      "trend": 62.03,
       "low": 55,
       "avg30": null,
       "avg7": null,
@@ -1059,7 +1059,7 @@
      "idProduct": 818037,
      "name": "The Glory of Team Rocket Booster",
      "price": {
-      "trend": 2.16,
+      "trend": 2.18,
       "low": 1.29,
       "avg30": null,
       "avg7": null,
@@ -1071,7 +1071,7 @@
      "idProduct": 818039,
      "name": "The Glory of Team Rocket Booster Box",
      "price": {
-      "trend": 74.37,
+      "trend": 75.34,
       "low": 46.69,
       "avg30": null,
       "avg7": null,
@@ -1096,7 +1096,7 @@
      "idProduct": 805575,
      "name": "Journey Together Booster",
      "price": {
-      "trend": 5.46,
+      "trend": 5.61,
       "low": 3.6,
       "avg30": null,
       "avg7": null,
@@ -1108,7 +1108,7 @@
      "idProduct": 805579,
      "name": "Journey Together Booster Box",
      "price": {
-      "trend": 183.51,
+      "trend": 183.73,
       "low": 134,
       "avg30": null,
       "avg7": null,
@@ -1120,7 +1120,7 @@
      "idProduct": 805593,
      "name": "Journey Together Elite Trainer Box",
      "price": {
-      "trend": 86.64,
+      "trend": 86.12,
       "low": 52,
       "avg30": null,
       "avg7": null,
@@ -1132,7 +1132,7 @@
      "idProduct": 805584,
      "name": "Journey Together Booster Bundle",
      "price": {
-      "trend": 43.33,
+      "trend": 43.53,
       "low": 35,
       "avg30": null,
       "avg7": null,
@@ -1157,7 +1157,7 @@
      "idProduct": 810651,
      "name": "Heat Wave Arena Booster",
      "price": {
-      "trend": 1.55,
+      "trend": 1.5,
       "low": 1,
       "avg30": null,
       "avg7": null,
@@ -1169,7 +1169,7 @@
      "idProduct": 810652,
      "name": "Heat Wave Arena Booster Box",
      "price": {
-      "trend": 70.35,
+      "trend": 69.39,
       "low": 44,
       "avg30": null,
       "avg7": null,
@@ -1198,7 +1198,7 @@
      "idProduct": 804826,
      "name": "Battle Partners Booster",
      "price": {
-      "trend": 1.96,
+      "trend": 1.93,
       "low": 1.3,
       "avg30": null,
       "avg7": null,
@@ -1210,7 +1210,7 @@
      "idProduct": 804827,
      "name": "Battle Partners Booster Box",
      "price": {
-      "trend": 56.97,
+      "trend": 56.72,
       "low": 44.49,
       "avg30": null,
       "avg7": null,
@@ -1235,7 +1235,7 @@
      "idProduct": 798923,
      "name": "Prismatic Evolutions Booster",
      "price": {
-      "trend": 11.75,
+      "trend": 12.06,
       "low": 7.99,
       "avg30": null,
       "avg7": null,
@@ -1247,8 +1247,8 @@
      "idProduct": 798930,
      "name": "Prismatic Evolutions Elite Trainer Box",
      "price": {
-      "trend": 135.05,
-      "low": 85,
+      "trend": 136.59,
+      "low": 88,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -1259,7 +1259,7 @@
      "idProduct": 798924,
      "name": "Prismatic Evolutions Booster Bundle",
      "price": {
-      "trend": 73.06,
+      "trend": 73.12,
       "low": 44,
       "avg30": null,
       "avg7": null,
@@ -1286,7 +1286,7 @@
      "idProduct": 794933,
      "name": "Terastal Festival ex Booster",
      "price": {
-      "trend": 7.41,
+      "trend": 7.45,
       "low": 5.89,
       "avg30": null,
       "avg7": null,
@@ -1298,8 +1298,8 @@
      "idProduct": 794934,
      "name": "Terastal Festival ex Booster Box",
      "price": {
-      "trend": 87.07,
-      "low": 63,
+      "trend": 87.91,
+      "low": 60.99,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -1323,7 +1323,7 @@
      "idProduct": 802822,
      "name": "McDonald's Dragon Discovery Booster",
      "price": {
-      "trend": 4.63,
+      "trend": 4.69,
       "low": 1.2,
       "avg30": null,
       "avg7": null,
@@ -1348,7 +1348,7 @@
      "idProduct": 784945,
      "name": "Surging Sparks Booster",
      "price": {
-      "trend": 6.8,
+      "trend": 6.78,
       "low": 4,
       "avg30": null,
       "avg7": null,
@@ -1360,7 +1360,7 @@
      "idProduct": 784949,
      "name": "Surging Sparks Booster Box",
      "price": {
-      "trend": 245.57,
+      "trend": 242.66,
       "low": 144.95,
       "avg30": null,
       "avg7": null,
@@ -1372,8 +1372,8 @@
      "idProduct": 784963,
      "name": "Surging Sparks Elite Trainer Box",
      "price": {
-      "trend": 136.74,
-      "low": 95,
+      "trend": 134.92,
+      "low": 103.99,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -1384,7 +1384,7 @@
      "idProduct": 784953,
      "name": "Surging Sparks Booster Bundle",
      "price": {
-      "trend": 48.41,
+      "trend": 47.98,
       "low": 35.9,
       "avg30": null,
       "avg7": null,
@@ -1423,8 +1423,8 @@
      "idProduct": 789976,
      "name": "Super Electric Breaker Booster Box",
      "price": {
-      "trend": 65.42,
-      "low": 50,
+      "trend": 65.51,
+      "low": 48.95,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -1448,7 +1448,7 @@
      "idProduct": 776321,
      "name": "Stellar Crown Booster",
      "price": {
-      "trend": 7.2,
+      "trend": 7.12,
       "low": 3.95,
       "avg30": null,
       "avg7": null,
@@ -1472,7 +1472,7 @@
      "idProduct": 776336,
      "name": "Stellar Crown Elite Trainer Box",
      "price": {
-      "trend": 95.33,
+      "trend": 94.58,
       "low": 50,
       "avg30": null,
       "avg7": null,
@@ -1484,7 +1484,7 @@
      "idProduct": 776329,
      "name": "Stellar Crown Booster Bundle",
      "price": {
-      "trend": 63.38,
+      "trend": 62.9,
       "low": 39,
       "avg30": null,
       "avg7": null,
@@ -1511,7 +1511,7 @@
      "idProduct": 781843,
      "name": "Paradise Dragona Booster",
      "price": {
-      "trend": 2.03,
+      "trend": 1.98,
       "low": 1.25,
       "avg30": null,
       "avg7": null,
@@ -1523,7 +1523,7 @@
      "idProduct": 781844,
      "name": "Paradise Dragona Booster Box",
      "price": {
-      "trend": 56.92,
+      "trend": 58.85,
       "low": 40.99,
       "avg30": null,
       "avg7": null,
@@ -1560,7 +1560,7 @@
      "idProduct": 770958,
      "name": "Shrouded Fable Elite Trainer Box",
      "price": {
-      "trend": 68.53,
+      "trend": 68.54,
       "low": 49.99,
       "avg30": null,
       "avg7": null,
@@ -1599,7 +1599,7 @@
      "idProduct": 773318,
      "name": "Stellar Miracle Booster Box",
      "price": {
-      "trend": 48.51,
+      "trend": 47.52,
       "low": 39.9,
       "avg30": null,
       "avg7": null,
@@ -1638,7 +1638,7 @@
      "idProduct": 769158,
      "name": "Night Wanderer Booster Box",
      "price": {
-      "trend": 55.13,
+      "trend": 52.83,
       "low": 39.9,
       "avg30": null,
       "avg7": null,
@@ -1663,7 +1663,7 @@
      "idProduct": 761217,
      "name": "Twilight Masquerade Booster",
      "price": {
-      "trend": 7.03,
+      "trend": 7.1,
       "low": 4,
       "avg30": null,
       "avg7": null,
@@ -1675,7 +1675,7 @@
      "idProduct": 761219,
      "name": "Twilight Masquerade Booster Box",
      "price": {
-      "trend": 260.61,
+      "trend": 262.46,
       "low": 175,
       "avg30": null,
       "avg7": null,
@@ -1687,7 +1687,7 @@
      "idProduct": 761229,
      "name": "Twilight Masquerade Elite Trainer Box",
      "price": {
-      "trend": 74.53,
+      "trend": 77.3,
       "low": 46,
       "avg30": null,
       "avg7": null,
@@ -1699,7 +1699,7 @@
      "idProduct": 761221,
      "name": "Twilight Masquerade Booster Bundle",
      "price": {
-      "trend": 48.44,
+      "trend": 47.87,
       "low": 34.95,
       "avg30": null,
       "avg7": null,
@@ -1763,7 +1763,7 @@
      "idProduct": 750399,
      "name": "Temporal Forces Booster",
      "price": {
-      "trend": 6.93,
+      "trend": 7.02,
       "low": 3.9,
       "avg30": null,
       "avg7": null,
@@ -1775,7 +1775,7 @@
      "idProduct": 750403,
      "name": "Temporal Forces Booster Box",
      "price": {
-      "trend": 234.3,
+      "trend": 235.45,
       "low": 150,
       "avg30": null,
       "avg7": null,
@@ -1838,7 +1838,7 @@
      "idProduct": 757141,
      "name": "Crimson Haze Booster Box",
      "price": {
-      "trend": 61.23,
+      "trend": 61.94,
       "low": 39.99,
       "avg30": null,
       "avg7": null,
@@ -1863,7 +1863,7 @@
      "idProduct": 745544,
      "name": "Paldean Fates Booster",
      "price": {
-      "trend": 19.06,
+      "trend": 18.86,
       "low": 9.9,
       "avg30": null,
       "avg7": null,
@@ -1875,7 +1875,7 @@
      "idProduct": 745548,
      "name": "Paldean Fates Elite Trainer Box",
      "price": {
-      "trend": 196.04,
+      "trend": 191.56,
       "low": 110,
       "avg30": null,
       "avg7": null,
@@ -1914,7 +1914,7 @@
      "idProduct": 749454,
      "name": "Cyber Judge Booster",
      "price": {
-      "trend": 1.83,
+      "trend": 1.76,
       "low": 1.5,
       "avg30": null,
       "avg7": null,
@@ -1926,7 +1926,7 @@
      "idProduct": 749456,
      "name": "Cyber Judge Booster Box",
      "price": {
-      "trend": 52.71,
+      "trend": 53.52,
       "low": 41.99,
       "avg30": null,
       "avg7": null,
@@ -1965,7 +1965,7 @@
      "idProduct": 749455,
      "name": "Wild Force Booster Box",
      "price": {
-      "trend": 60.71,
+      "trend": 59.43,
       "low": 39.9,
       "avg30": null,
       "avg7": null,
@@ -1992,7 +1992,7 @@
      "idProduct": 740460,
      "name": "Shiny Treasure ex Booster",
      "price": {
-      "trend": 8.87,
+      "trend": 10.12,
       "low": 6.5,
       "avg30": null,
       "avg7": null,
@@ -2004,7 +2004,7 @@
      "idProduct": 740461,
      "name": "Shiny Treasure ex Booster Box",
      "price": {
-      "trend": 91.69,
+      "trend": 91.74,
       "low": 82,
       "avg30": null,
       "avg7": null,
@@ -2029,7 +2029,7 @@
      "idProduct": 728716,
      "name": "Paradox Rift Booster",
      "price": {
-      "trend": 4.9,
+      "trend": 4.94,
       "low": 3.85,
       "avg30": null,
       "avg7": null,
@@ -2041,7 +2041,7 @@
      "idProduct": 728718,
      "name": "Paradox Rift Booster Box",
      "price": {
-      "trend": 213.95,
+      "trend": 215.7,
       "low": 84.99,
       "avg30": null,
       "avg7": null,
@@ -2053,7 +2053,7 @@
      "idProduct": 728727,
      "name": "Paradox Rift Roaring Moon Elite Trainer Box",
      "price": {
-      "trend": 87.4,
+      "trend": 89.86,
       "low": 64,
       "avg30": null,
       "avg7": null,
@@ -2104,7 +2104,7 @@
      "idProduct": 732596,
      "name": "Future Flash Booster Box",
      "price": {
-      "trend": 60.31,
+      "trend": 62.43,
       "low": 47.49,
       "avg30": null,
       "avg7": null,
@@ -2132,7 +2132,7 @@
      "name": "Ancient Roar Booster",
      "price": {
       "trend": 2.39,
-      "low": 1.49,
+      "low": 1,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -2143,7 +2143,7 @@
      "idProduct": 732595,
      "name": "Ancient Roar Booster Box",
      "price": {
-      "trend": 65.41,
+      "trend": 65.98,
       "low": 50,
       "avg30": null,
       "avg7": null,
@@ -2180,7 +2180,7 @@
      "idProduct": 719694,
      "name": "151 Booster",
      "price": {
-      "trend": 23.08,
+      "trend": 23.41,
       "low": 17.99,
       "avg30": null,
       "avg7": null,
@@ -2204,8 +2204,8 @@
      "idProduct": 719695,
      "name": "151 Booster Bundle",
      "price": {
-      "trend": 124.23,
-      "low": 82,
+      "trend": 124.54,
+      "low": 80,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -2231,7 +2231,7 @@
      "idProduct": 726557,
      "name": "Raging Surf Booster",
      "price": {
-      "trend": 3.37,
+      "trend": 3.16,
       "low": 1.3,
       "avg30": null,
       "avg7": null,
@@ -2243,7 +2243,7 @@
      "idProduct": 726556,
      "name": "Raging Surf Booster Box",
      "price": {
-      "trend": 85.2,
+      "trend": 84.95,
       "low": 49.9,
       "avg30": null,
       "avg7": null,
@@ -2268,8 +2268,8 @@
      "idProduct": 715466,
      "name": "Obsidian Flames Booster",
      "price": {
-      "trend": 6.98,
-      "low": 4.27,
+      "trend": 7.04,
+      "low": 4.25,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -2281,7 +2281,7 @@
      "name": "Obsidian Flames Booster Box",
      "price": {
       "trend": 226.02,
-      "low": 175,
+      "low": 165,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -2292,7 +2292,7 @@
      "idProduct": 715464,
      "name": "Obsidian Flames Elite Trainer Box",
      "price": {
-      "trend": 193.26,
+      "trend": 198.03,
       "low": 144.99,
       "avg30": null,
       "avg7": null,
@@ -2304,7 +2304,7 @@
      "idProduct": 715781,
      "name": "Obsidian Flames Booster Bundle",
      "price": {
-      "trend": 145.77,
+      "trend": 142.5,
       "low": 150,
       "avg30": null,
       "avg7": null,
@@ -2369,7 +2369,7 @@
      "name": "Ruler of the Black Flame Booster Box",
      "price": {
       "trend": 76.97,
-      "low": 62.49,
+      "low": 62.99,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -2395,8 +2395,8 @@
      "idProduct": 704498,
      "name": "Pokémon Card 151 Booster",
      "price": {
-      "trend": 10.56,
-      "low": 9,
+      "trend": 10.73,
+      "low": 8.99,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -2407,7 +2407,7 @@
      "idProduct": 718514,
      "name": "Pokémon Card 151 Booster Box",
      "price": {
-      "trend": 214.75,
+      "trend": 211.61,
       "low": 155,
       "avg30": null,
       "avg7": null,
@@ -2432,7 +2432,7 @@
      "idProduct": 703155,
      "name": "Paldea Evolved Booster",
      "price": {
-      "trend": 6.53,
+      "trend": 6.72,
       "low": 3.5,
       "avg30": null,
       "avg7": null,
@@ -2456,8 +2456,8 @@
      "idProduct": 703175,
      "name": "Paldea Evolved Elite Trainer Box",
      "price": {
-      "trend": 135.98,
-      "low": 90,
+      "trend": 139.52,
+      "low": 95,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -2508,7 +2508,7 @@
      "name": "Clay Burst Booster Box",
      "price": {
       "trend": 67.39,
-      "low": 54,
+      "low": 52.49,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -2571,7 +2571,7 @@
      "idProduct": 692088,
      "name": "Scarlet & Violet Booster",
      "price": {
-      "trend": 5.53,
+      "trend": 5.48,
       "low": 3.9,
       "avg30": null,
       "avg7": null,
@@ -2583,7 +2583,7 @@
      "idProduct": 692092,
      "name": "Scarlet & Violet Booster Box",
      "price": {
-      "trend": 194.96,
+      "trend": 192,
       "low": 145,
       "avg30": null,
       "avg7": null,
@@ -2595,7 +2595,7 @@
      "idProduct": 692101,
      "name": "Scarlet & Violet Koraidon Elite Trainer Box",
      "price": {
-      "trend": 100.86,
+      "trend": 102.03,
       "low": 69.9,
       "avg30": null,
       "avg7": null,
@@ -2683,7 +2683,7 @@
      "idProduct": 683006,
      "name": "Crown Zenith Booster",
      "price": {
-      "trend": 24.09,
+      "trend": 23.63,
       "low": 15,
       "avg30": null,
       "avg7": null,
@@ -2695,7 +2695,7 @@
      "idProduct": 683009,
      "name": "Crown Zenith Elite Trainer Box",
      "price": {
-      "trend": 255.48,
+      "trend": 251.5,
       "low": 170,
       "avg30": null,
       "avg7": null,
@@ -2707,7 +2707,7 @@
      "idProduct": 800418,
      "name": "Crown Zenith Booster Bundle",
      "price": {
-      "trend": 297.76,
+      "trend": 296.86,
       "low": 265,
       "avg30": null,
       "avg7": null,
@@ -2746,7 +2746,7 @@
      "idProduct": 689087,
      "name": "Scarlet ex Booster Box",
      "price": {
-      "trend": 81.13,
+      "trend": 82.52,
       "low": 69,
       "avg30": null,
       "avg7": null,
@@ -2773,7 +2773,7 @@
      "idProduct": 689086,
      "name": "Violet ex Booster",
      "price": {
-      "trend": 2.53,
+      "trend": 2.43,
       "low": 1.49,
       "avg30": null,
       "avg7": null,
@@ -2824,7 +2824,7 @@
      "idProduct": 681796,
      "name": "VSTAR Universe Booster Box",
      "price": {
-      "trend": 140.18,
+      "trend": 138.34,
       "low": 115,
       "avg30": null,
       "avg7": null,
@@ -2851,7 +2851,7 @@
      "idProduct": 692871,
      "name": "Pokémon Card Gym Promo Scarlet & Violet Vol. 1 Booster",
      "price": {
-      "trend": 4.04,
+      "trend": 3.99,
       "low": 3.49,
       "avg30": null,
       "avg7": null,
@@ -2900,7 +2900,7 @@
      "idProduct": 672338,
      "name": "Silver Tempest Elite Trainer Box",
      "price": {
-      "trend": 139.05,
+      "trend": 138.5,
       "low": 137.95,
       "avg30": null,
       "avg7": null,
@@ -2951,8 +2951,8 @@
      "idProduct": 675864,
      "name": "Paradigm Trigger Booster Box",
      "price": {
-      "trend": 115.61,
-      "low": 94.99,
+      "trend": 111.37,
+      "low": 95,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -2976,7 +2976,7 @@
      "idProduct": 665527,
      "name": "Lost Origin Booster",
      "price": {
-      "trend": 11.67,
+      "trend": 12.1,
       "low": 7.48,
       "avg30": null,
       "avg7": null,
@@ -2988,7 +2988,7 @@
      "idProduct": 665526,
      "name": "Lost Origin Booster Box",
      "price": {
-      "trend": 387.74,
+      "trend": 398.54,
       "low": 290,
       "avg30": null,
       "avg7": null,
@@ -3115,7 +3115,7 @@
      "idProduct": 665654,
      "name": "Lost Abyss Booster Box",
      "price": {
-      "trend": 183.62,
+      "trend": 183.57,
       "low": 119,
       "avg30": null,
       "avg7": null,
@@ -3140,7 +3140,7 @@
      "idProduct": 653699,
      "name": "Pokémon GO Booster",
      "price": {
-      "trend": 34.2,
+      "trend": 32.97,
       "low": 7.95,
       "avg30": null,
       "avg7": null,
@@ -3152,7 +3152,7 @@
      "idProduct": 653700,
      "name": "Pokémon GO Elite Trainer Box",
      "price": {
-      "trend": 114.03,
+      "trend": 114.44,
       "low": 63.9,
       "avg30": null,
       "avg7": null,
@@ -3240,8 +3240,8 @@
      "idProduct": 611359,
      "name": "Astral Radiance Elite Trainer Box",
      "price": {
-      "trend": 106.41,
-      "low": 90,
+      "trend": 106.47,
+      "low": 89.95,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -3382,7 +3382,7 @@
      "idProduct": 583513,
      "name": "Brilliant Stars Booster",
      "price": {
-      "trend": 9.04,
+      "trend": 8.96,
       "low": 5.49,
       "avg30": null,
       "avg7": null,
@@ -3394,7 +3394,7 @@
      "idProduct": 583512,
      "name": "Brilliant Stars Booster Box",
      "price": {
-      "trend": 421.77,
+      "trend": 413.83,
       "low": 300,
       "avg30": null,
       "avg7": null,
@@ -3406,8 +3406,8 @@
      "idProduct": 583510,
      "name": "Brilliant Stars Elite Trainer Box",
      "price": {
-      "trend": 176.04,
-      "low": 148,
+      "trend": 175.6,
+      "low": 150,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -3445,7 +3445,7 @@
      "idProduct": 609612,
      "name": "Battle Region Booster Box",
      "price": {
-      "trend": 74.25,
+      "trend": 74.87,
       "low": 59.99,
       "avg30": null,
       "avg7": null,
@@ -3511,7 +3511,7 @@
      "idProduct": 576801,
      "name": "VMAX Climax Booster",
      "price": {
-      "trend": 13.14,
+      "trend": 12.94,
       "low": 11,
       "avg30": null,
       "avg7": null,
@@ -3523,7 +3523,7 @@
      "idProduct": 576800,
      "name": "VMAX Climax Booster Box",
      "price": {
-      "trend": 120.32,
+      "trend": 114.38,
       "low": 83.9,
       "avg30": null,
       "avg7": null,
@@ -3548,7 +3548,7 @@
      "idProduct": 574591,
      "name": "Fusion Strike Booster",
      "price": {
-      "trend": 12.56,
+      "trend": 12.72,
       "low": 9.85,
       "avg30": null,
       "avg7": null,
@@ -3560,7 +3560,7 @@
      "idProduct": 574592,
      "name": "Fusion Strike Booster Box",
      "price": {
-      "trend": 817.86,
+      "trend": 830,
       "low": 490,
       "avg30": null,
       "avg7": null,
@@ -3637,7 +3637,7 @@
      "name": "Celebrations Booster",
      "price": {
       "trend": 27.25,
-      "low": 21,
+      "low": 20,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -3687,7 +3687,7 @@
      "idProduct": 573595,
      "name": "Fusion Arts Booster Box",
      "price": {
-      "trend": 173.05,
+      "trend": 185.58,
       "low": 84.99,
       "avg30": null,
       "avg7": null,
@@ -3827,7 +3827,7 @@
      "idProduct": 557969,
      "name": "Chilling Reign Booster",
      "price": {
-      "trend": 8.71,
+      "trend": 8.57,
       "low": 5.5,
       "avg30": null,
       "avg7": null,
@@ -3851,7 +3851,7 @@
      "idProduct": 557971,
      "name": "Chilling Reign Ice Rider Calyrex Elite Trainer Box",
      "price": {
-      "trend": 134.65,
+      "trend": 135.02,
       "low": 96.9,
       "avg30": null,
       "avg7": null,
@@ -3876,7 +3876,7 @@
      "idProduct": 564172,
      "name": "Eevee Heroes Booster",
      "price": {
-      "trend": 6.62,
+      "trend": 6.36,
       "low": 3.5,
       "avg30": null,
       "avg7": null,
@@ -4005,7 +4005,7 @@
      "idProduct": 527430,
      "name": "Battle Styles Booster Box",
      "price": {
-      "trend": 284.8,
+      "trend": 281.81,
       "low": 248,
       "avg30": null,
       "avg7": null,
@@ -4069,7 +4069,7 @@
      "idProduct": 526125,
      "name": "Shining Fates Booster",
      "price": {
-      "trend": 14.01,
+      "trend": 13.86,
       "low": 11.5,
       "avg30": null,
       "avg7": null,
@@ -4081,7 +4081,7 @@
      "idProduct": 526120,
      "name": "Shining Fates Elite Trainer Box",
      "price": {
-      "trend": 118.54,
+      "trend": 117.46,
       "low": 110,
       "avg30": null,
       "avg7": null,
@@ -4106,7 +4106,7 @@
      "idProduct": 550931,
      "name": "McDonald's Collection 25th Anniversary Booster",
      "price": {
-      "trend": 16.62,
+      "trend": 15.97,
       "low": 3.4,
       "avg30": null,
       "avg7": null,
@@ -4209,7 +4209,7 @@
      "idProduct": 522570,
      "name": "Shiny Star V Booster",
      "price": {
-      "trend": 11.32,
+      "trend": 11.56,
       "low": 9,
       "avg30": null,
       "avg7": null,
@@ -4222,7 +4222,7 @@
      "name": "Shiny Star V Booster Box",
      "price": {
       "trend": 112.14,
-      "low": 104,
+      "low": 91.99,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -4248,7 +4248,7 @@
      "idProduct": 494514,
      "name": "Vivid Voltage Booster",
      "price": {
-      "trend": 14.97,
+      "trend": 14.71,
       "low": 6.5,
       "avg30": null,
       "avg7": null,
@@ -4309,7 +4309,7 @@
      "idProduct": 488304,
      "name": "Champion’s Path Elite Trainer Box",
      "price": {
-      "trend": 155.14,
+      "trend": 150.99,
       "low": 138,
       "avg30": null,
       "avg7": null,
@@ -4409,7 +4409,7 @@
      "idProduct": 462229,
      "name": "Darkness Ablaze Elite Trainer Box",
      "price": {
-      "trend": 110.66,
+      "trend": 108.1,
       "low": 90,
       "avg30": null,
       "avg7": null,
@@ -4512,7 +4512,7 @@
      "idProduct": 453278,
      "name": "Rebel Clash Booster",
      "price": {
-      "trend": 9.41,
+      "trend": 9.28,
       "low": 5.75,
       "avg30": null,
       "avg7": null,
@@ -4651,7 +4651,7 @@
      "idProduct": 427146,
      "name": "Sword & Shield Booster Box",
      "price": {
-      "trend": 466.14,
+      "trend": 438.74,
       "low": 320,
       "avg30": null,
       "avg7": null,
@@ -4805,7 +4805,7 @@
      "idProduct": 398444,
      "name": "Cosmic Eclipse Booster",
      "price": {
-      "trend": 53.93,
+      "trend": 55.73,
       "low": 29,
       "avg30": null,
       "avg7": null,
@@ -4907,7 +4907,7 @@
      "idProduct": 550361,
      "name": "Alter Genesis Booster",
      "price": {
-      "trend": 12.94,
+      "trend": 13.26,
       "low": 10.5,
       "avg30": null,
       "avg7": null,
@@ -4956,7 +4956,7 @@
      "idProduct": 381198,
      "name": "Hidden Fates Elite Trainer Box",
      "price": {
-      "trend": 396.72,
+      "trend": 392.5,
       "low": 300,
       "avg30": null,
       "avg7": null,
@@ -5416,7 +5416,7 @@
      "idProduct": 366887,
      "name": "Team Up Booster",
      "price": {
-      "trend": 171.28,
+      "trend": 169.57,
       "low": 49.99,
       "avg30": null,
       "avg7": null,
@@ -5887,7 +5887,7 @@
      "idProduct": 551876,
      "name": "Sky-Splitting Charisma Booster",
      "price": {
-      "trend": 35.42,
+      "trend": 36.66,
       "low": 33.95,
       "avg30": null,
       "avg7": null,
@@ -6053,7 +6053,7 @@
      "idProduct": 551891,
      "name": "Forbidden Light JP Booster",
      "price": {
-      "trend": 15.81,
+      "trend": 16.44,
       "low": 20,
       "avg30": null,
       "avg7": null,
@@ -6090,7 +6090,7 @@
      "idProduct": 315122,
      "name": "Ultra Prism Booster",
      "price": {
-      "trend": 24.31,
+      "trend": 25.53,
       "low": 15,
       "avg30": null,
       "avg7": null,
@@ -6244,7 +6244,7 @@
      "idProduct": 301170,
      "name": "Crimson Invasion Booster",
      "price": {
-      "trend": 16.69,
+      "trend": 16.64,
       "low": 9,
       "avg30": null,
       "avg7": null,
@@ -6447,7 +6447,7 @@
      "idProduct": 298777,
      "name": "Burning Shadows Booster",
      "price": {
-      "trend": 19.28,
+      "trend": 18.96,
       "low": 12.5,
       "avg30": null,
       "avg7": null,
@@ -6460,7 +6460,7 @@
      "name": "Burning Shadows Booster Box",
      "price": {
       "trend": 1085.15,
-      "low": 489.9,
+      "low": 469.99,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -6969,7 +6969,7 @@
      "idProduct": 293332,
      "name": "Evolutions Booster Box",
      "price": {
-      "trend": 4127.8,
+      "trend": 4055.8,
       "low": 3100,
       "avg30": null,
       "avg7": null,
@@ -7117,7 +7117,7 @@
      "name": "Generations Elite Trainer Box",
      "price": {
       "trend": 3159.73,
-      "low": 5000,
+      "low": 4500,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -7141,7 +7141,7 @@
      "idProduct": 287243,
      "name": "BREAKpoint Booster",
      "price": {
-      "trend": 80.47,
+      "trend": 80.52,
       "low": 33.33,
       "avg30": null,
       "avg7": null,
@@ -7215,7 +7215,7 @@
      "name": "BREAKthrough Booster Box",
      "price": {
       "trend": 2965.03,
-      "low": 2499,
+      "low": 3395,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -7509,7 +7509,7 @@
      "idProduct": 271862,
      "name": "Flashfire Booster",
      "price": {
-      "trend": 107.23,
+      "trend": 105.42,
       "low": 30,
       "avg30": null,
       "avg7": null,
@@ -8148,7 +8148,7 @@
      "idProduct": 271851,
      "name": "Triumphant Booster",
      "price": {
-      "trend": 376.74,
+      "trend": 350.29,
       "low": 109,
       "avg30": null,
       "avg7": null,
@@ -8791,7 +8791,7 @@
      "name": "Diamond & Pearl Booster",
      "price": {
       "trend": 222.31,
-      "low": 350,
+      "low": 335,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -9310,7 +9310,7 @@
      "name": "POP Series 1 Booster",
      "price": {
       "trend": 128.8,
-      "low": 38.99,
+      "low": 35,
       "avg30": null,
       "avg7": null,
       "avg1": null
@@ -10048,7 +10048,7 @@
      "idProduct": 271849,
      "name": "Fossil Booster",
      "price": {
-      "trend": 412.7,
+      "trend": 378.37,
       "low": 275,
       "avg30": null,
       "avg7": null,
@@ -10147,7 +10147,7 @@
      "name": "Base Set Booster Box",
      "price": {
       "trend": 19020.98,
-      "low": 13000,
+      "low": 11000,
       "avg30": null,
       "avg7": null,
       "avg1": null
